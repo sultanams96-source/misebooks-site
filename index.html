@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mise Books — Accounting for restaurants in the UAE</title>
+<meta name="description" content="Mise Books is an accounting firm for restaurants only. Bookkeeping, VAT, corporate tax, payroll, delivery-app reconciliation and monthly owner's reports in the UAE.">
+<meta property="og:title" content="Mise Books — Accounting for restaurants">
+<meta property="og:description" content="Your books, in place. Your margins, explained. Free Profit Leak Scan for UAE restaurants.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FFD23F'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%231A1A1A'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--y:#FFD23F;--cream:#FFF8DC;--line:#F0E6BF;--ink:#1A1A1A;--mid:#3A3A3A;--soft:#5A5A5A}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6}
+a{color:var(--ink)}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+section{padding:clamp(48px,8vw,80px) 0}
+.cream{background:var(--cream)}
+h2{font-size:clamp(28px,5vw,40px);margin-bottom:10px}
+.lead{font-size:clamp(16px,2.2vw,18px);color:var(--mid);max-width:640px;margin:0 0 28px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:17px;padding:15px 24px;border-radius:10px;text-align:center}
+.btn-y{background:var(--y);color:var(--ink);box-shadow:0 2px 0 var(--ink)}
+.btn-o{background:#fff;border:1.5px solid var(--ink);color:var(--ink)}
+.btn-k{background:var(--ink);color:#fff}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;max-width:1200px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px}
+.mark{width:28px;height:28px;border-radius:8px;background:var(--y);display:inline-block}
+nav{display:flex;align-items:center;gap:22px;font-size:15px}
+nav a{text-decoration:none}
+nav .btn{padding:10px 16px;font-size:15px}
+.hero{background:var(--cream)}
+.hero .wrap{display:flex;flex-wrap:wrap;gap:clamp(32px,5vw,56px);align-items:center}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#7A5600;margin:0 0 14px}
+.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.05;margin-bottom:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.flash{box-shadow:0 12px 32px rgba(122,86,0,.1)}
+.pill{font-size:11px;font-weight:600;background:var(--ink);color:#fff;padding:4px 10px;border-radius:99px;white-space:nowrap}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--cream);border-radius:10px;padding:12px}
+.stat small{display:block;color:var(--soft);font-size:13px}
+.stat b{font-family:'Space Grotesk',sans-serif;font-size:clamp(20px,4vw,26px);font-weight:600}
+.prob{background:var(--cream);border-top:4px solid var(--y);border-radius:12px;padding:22px}
+.prob h3{font-size:19px;margin-bottom:6px}
+.prob p,.svc ul,.step p,.faq p{color:var(--mid);font-size:15px;margin:0}
+.num{display:inline-block;font-size:13px;font-weight:700;background:var(--y);padding:2px 10px;border-radius:6px;margin-bottom:10px}
+.svc h3{font-size:22px;margin-bottom:10px}
+.svc ul{padding-left:20px}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}
+.step{border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;gap:14px}
+.dot{flex:0 0 40px;height:40px;border-radius:99px;background:var(--y);font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center}
+.step b{display:block}
+.price{display:flex;flex-direction:column;gap:8px}
+.price h3{font-size:20px}
+.amt{font-family:'Space Grotesk',sans-serif;font-size:30px;font-weight:700}
+.amt span{font-family:Inter,sans-serif;font-size:14px;font-weight:400;color:var(--soft)}
+.price .for{font-size:14px;color:var(--soft)}
+.price ul{margin:0;padding-left:18px;font-size:14px;color:var(--mid)}
+.popular{background:var(--y);border:2px solid var(--ink)}
+.popular .for,.popular ul,.popular .amt span{color:var(--ink)}
+.scan{background:var(--y)}
+.scan .wrap{display:flex;flex-wrap:wrap;gap:clamp(28px,5vw,48px);align-items:center}
+.trust{background:var(--cream);border-radius:12px;padding:18px}
+.trust b{display:block;margin-bottom:4px}
+.trust p{margin:0;font-size:14px;color:var(--mid)}
+.faq{background:#fff;border-radius:12px;padding:20px;margin-bottom:12px}
+.faq b{display:block;margin-bottom:6px}
+footer{background:var(--ink);color:#D9D9D9;font-size:14px}
+footer .wrap{padding-top:44px;padding-bottom:44px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px}
+footer a{color:#fff}
+.legal{flex:1 1 100%;border-top:1px solid #333;padding-top:18px;font-size:13px}
+@media (max-width:760px){
+  nav .nl{display:none}
+  .btns{flex-direction:column}
+  .btns .btn{width:100%}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a class="logo" href="#top"><span class="mark" aria-hidden="true"></span>Mise Books</a>
+    <nav aria-label="Main">
+      <a class="nl" href="#services">Services</a>
+      <a class="nl" href="#how">How it works</a>
+      <a class="nl" href="#packages">Packages</a>
+      <a class="nl" href="#faq">FAQ</a>
+      <a class="btn btn-y" href="#scan">Free scan</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div style="flex:1 1 440px;min-width:0">
+      <p class="eyebrow">Accounting for restaurants only · UAE</p>
+      <h1>Your books, in place. Your margins, explained.</h1>
+      <p class="lead" style="margin:0 0 8px">We reconcile your POS, delivery apps, cards and cash every month, file your VAT, run payroll — and show you exactly where your margin goes.</p>
+      <p lang="ar" dir="rtl" style="margin:0;font-size:18px;color:var(--soft);text-align:left">محاسبة مصممة للمطاعم</p>
+      <div class="btns">
+        <a class="btn btn-y" href="#scan">Book a free Profit Leak Scan</a>
+        <a class="btn btn-o" href="#packages">See packages &amp; prices</a>
+      </div>
+    </div>
+    <div class="card flash" style="flex:1 1 340px;min-width:0">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+        <b style="font-family:'Space Grotesk',sans-serif;font-size:18px">Monday flash report</b>
+        <span class="pill">SAMPLE DATA</span>
+      </div>
+      <div class="stats">
+        <div class="stat"><small>Sales last week</small><b>AED 48,200</b></div>
+        <div class="stat"><small>Prime cost</small><b>61.4%</b></div>
+        <div class="stat"><small>Delivery share</small><b>42%</b></div>
+        <div class="stat"><small>Labour</small><b>27.9%</b></div>
+      </div>
+      <div style="border-top:1px solid var(--line);padding-top:14px;font-size:15px">
+        <b>Action this week</b><br>
+        <span style="color:var(--mid)">Aggregator payout short by AED 1,850 across 9 orders — claim drafted for your approval.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Sound familiar?</h2>
+    <p class="lead">Most restaurant accountants are compliant, not optimised. They file — but they don't tell you why your margin moved.</p>
+    <div class="grid">
+      <div class="prob"><h3>Delivery apps pay you less than you sold</h3><p>Commissions, promos and refunds come out before the payout. Nobody checks them order by order.</p></div>
+      <div class="prob"><h3>Food cost you only see at year-end</h3><p>Supplier prices creep up, wastage goes unlogged, and the P&amp;L arrives too late to act on.</p></div>
+      <div class="prob"><h3>2027 brings new rules</h3><p>Small Business Relief ends for periods after 31 Dec 2026, and e-invoicing goes live for most businesses on 1 July 2027.</p></div>
+      <div class="prob"><h3>Cash that doesn't add up</h3><p>POS cash, deposits and petty cash rarely match — and small gaps every day become big ones.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cream" id="services">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p class="lead">One team for your books, your compliance and your numbers — built around how restaurants actually run.</p>
+    <div class="grid">
+      <div class="card svc"><span class="num">01</span><h3>Monthly accounting</h3><ul><li>Monthly bookkeeping</li><li>POS, card and cash reconciliation</li><li>Delivery-app reconciliation (Talabat, Deliveroo, Noon, Careem, Keeta)</li><li>Supplier bills and payables</li></ul></div>
+      <div class="card svc"><span class="num">02</span><h3>Compliance</h3><ul><li>VAT registration and returns</li><li>Corporate tax registration and annual return</li><li>Payroll and WPS</li><li>E-invoicing readiness and setup</li></ul></div>
+      <div class="card svc"><span class="num">03</span><h3>Profit insight</h3><ul><li>COGS, food cost and prime cost every month</li><li>Menu profitability by channel</li><li>Supplier price alerts and wastage review</li><li>Cash-flow forecasting</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2 style="margin-bottom:28px">How it works</h2>
+    <ol class="steps">
+      <li class="step"><span class="dot">1</span><div><b>Onboarding</b><p>We set up your books, connect your POS and bank, and clean up past records.</p></div></li>
+      <li class="step"><span class="dot">2</span><div><b>Daily habit</b><p>Your team snaps supplier bills on their phone. That's it.</p></div></li>
+      <li class="step"><span class="dot">3</span><div><b>Every Monday</b><p>A flash report on WhatsApp: sales by channel, costs, cash gaps.</p></div></li>
+      <li class="step"><span class="dot">4</span><div><b>By the 5th</b><p>You send a simple Month-End Pack: petty cash, stock count, staff changes.</p></div></li>
+      <li class="step"><span class="dot">5</span><div><b>By the 15th</b><p>Your P&amp;L, KPIs, owner's report and 3 clear actions.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="cream" id="packages">
+  <div class="wrap">
+    <h2>Packages</h2>
+    <p class="lead">Monthly, no hidden fees. Prices exclude 5% VAT. Two months free when you pay annually.</p>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))">
+      <div class="card price">
+        <h3>Essentials</h3>
+        <div class="amt">AED 1,499 <span>/month</span></div>
+        <div class="for">Small café, kiosk or cloud kitchen</div>
+        <ul><li>Bookkeeping (~100 transactions)</li><li>Bank reconciliation</li><li>VAT filing</li><li>Monthly P&amp;L with COGS + food cost %</li></ul>
+      </div>
+      <div class="card price popular">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><h3>Starter</h3><span class="pill">MOST POPULAR</span></div>
+        <div class="amt">AED 2,999 <span>/month</span></div>
+        <div class="for">One established outlet</div>
+        <ul><li>Everything in Essentials</li><li>Daily sales reconciliation</li><li>Up to 2 delivery apps reconciled</li><li>Restaurant-format P&amp;L</li><li>Monthly owner's report</li></ul>
+      </div>
+      <div class="card price">
+        <h3>Growth</h3>
+        <div class="amt">AED 4,999 <span>/month</span></div>
+        <div class="for">Busy, delivery-heavy outlet</div>
+        <ul><li>Everything in Starter</li><li>All delivery apps reconciled</li><li>Payroll + WPS (up to 15 staff)</li><li>Inventory and prime cost</li><li>KPI dashboard + quarterly review</li></ul>
+      </div>
+      <div class="card price">
+        <h3>Multi-Outlet</h3>
+        <div class="amt" style="font-size:26px">Tailored quote</div>
+        <div class="for">2–3 outlets</div>
+        <ul><li>Everything in Growth</li><li>Per-outlet + consolidated P&amp;L</li><li>Payroll + WPS</li><li>Menu engineering, cash-flow forecast</li><li>Monthly review + dedicated accountant</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="scan" id="scan">
+  <div class="wrap">
+    <div style="flex:1 1 420px;min-width:0">
+      <h2>Free Profit Leak Scan</h2>
+      <p style="font-size:clamp(16px,2.2vw,18px);margin:0 0 22px">Send us one month of files. Within 5 working days you get a one-page report showing what you're losing — in dirhams. No commitment.</p>
+      <div class="btns" style="margin-top:0">
+        <a class="btn btn-k" href="https://wa.me/971567638353?text=Hi%20Mise%20Books%2C%20I%27d%20like%20a%20free%20Profit%20Leak%20Scan">Book on WhatsApp</a>
+      </div>
+      <p style="margin:12px 0 0;font-size:14px">Or call +971 56 763 8353 · +971 56 824 8253</p>
+    </div>
+    <div class="card" style="flex:1 1 320px;min-width:0">
+      <b style="font-size:17px">What we check</b>
+      <ul style="margin:10px 0 0;padding-left:20px;color:var(--mid)">
+        <li>Delivery-app payouts vs. your POS, order by order</li>
+        <li>Your real card processing fee rate</li>
+        <li>VAT you paid on commissions but never claimed</li>
+        <li>Your e-invoicing readiness for 2027</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 style="margin-bottom:24px">Why owners trust us</h2>
+    <div class="grid">
+      <div class="trust"><b>Read-only access</b><p>We never move or hold your money.</p></div>
+      <div class="trust"><b>Your data stays yours</b><p>Your accounts, in your name.</p></div>
+      <div class="trust"><b>Secure systems</b><p>Business-grade tools for your data.</p></div>
+      <div class="trust"><b>Arabic &amp; English</b><p>Reports and support in both.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cream" id="faq">
+  <div class="wrap" style="max-width:900px">
+    <h2 style="margin-bottom:24px">Questions owners ask</h2>
+    <div class="faq"><b>Do you touch our money?</b><p>No. We work with read-only access to your bank and apps. Payments always stay with you.</p></div>
+    <div class="faq"><b>We use Foodics, not Sapaad. Is that okay?</b><p>Yes. We work with your existing POS — no need to switch.</p></div>
+    <div class="faq"><b>What changes for us in 2027?</b><p>Many restaurants file their first real corporate tax calculation, and you'll need an e-invoicing provider to receive supplier invoices. We set both up.</p></div>
+    <div class="faq"><b>Our books are a mess. Can you still help?</b><p>Yes. We quote a one-off cleanup, then start the monthly service on clean books.</p></div>
+    <div class="faq"><b>How do we switch from our current accountant?</b><p>We handle the handover with them directly, within 14 days.</p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div style="flex:1 1 280px">
+      <div class="logo" style="color:#fff;margin-bottom:8px"><span class="mark" aria-hidden="true" style="width:24px;height:24px"></span>Mise Books</div>
+      <div>Accounting for restaurants · Dubai, UAE</div>
+    </div>
+    <div style="flex:1 1 280px">
+      <b style="color:#fff">Contact</b><br>
+      Call / WhatsApp: <a href="tel:+971567638353">+971 56 763 8353</a> · <a href="tel:+971568248253">+971 56 824 8253</a><br>
+      Email: <a href="mailto:rameez@misebooks.com">rameez@misebooks.com</a>
+    </div>
+    <div class="legal">Services provided by [Licensed provider name], licence no. [XXXXX]. Representation before the FTA is handled through a registered tax agent. Prices exclude 5% VAT. © Mise Books</div>
+  </div>
+</footer>
+
+</body>
+</html>
